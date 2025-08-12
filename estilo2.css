@@ -1,0 +1,113 @@
+
+h1, h2, h3, h4{
+	color: white;
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+label{
+	color: white;
+	font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+#esp{
+	margin-top: 3px;
+	margin-bottom: 3px;	
+}
+body{
+	margin-right: 100px;
+	margin-left: 100px;
+	background-image:url(Fundo-manuel.jpg);	
+	background-position: bottom;
+}
+.pos{
+	margin-top: -16px;
+ 	float: right;
+	height: 100 px;
+	width: 200px;
+}
+footer{
+    color: white;
+	margin-left: 18px;
+}
+.div{
+	margin-right: -15px;
+	margin-left: -15px;
+	display:inline;
+}
+h4{
+	margin-bottom: 1px;
+}
+.inputs{
+	height: 29px;
+	width: 500px;
+	border-radius: 4px;
+	display: block;
+	border: none;
+	outline: none;	
+}
+input:hover{
+	border: 1px solid rgb(122, 213, 255);
+	transition: 1s;
+}
+.num{
+	height: 20px;
+	width: 200px;
+	margin-top: 3px;
+	margin-bottom: 3px;
+	border-radius: 4px;
+	border: 0px;
+}
+select{
+	width: 150px;
+	height: 24px;
+	border-radius: 4px;
+	font-family: 'Times New Roman', Times, serif;
+	outline: none;
+}
+a> button{
+	margin-top: 6px;
+	border: 0px;
+	border-radius: 4px;
+	background-color:goldenrod;
+	color: white;
+	font-size: 14px;
+	font-family: 'Times New Roman', Times, serif;
+	width: 84px;
+	height: 36px;
+	cursor: pointer;
+}
+button:hover{
+	cursor: pointer;
+	border: 3px;
+	border-radius: 8px;
+	background-color:white;
+	color: black;
+	transition: 3s;
+}
+#mat{
+	width: 49.5%
+}
+#conf{
+	margin-left: 10px;
+	width: 49%;
+}
+section{
+	justify-content: space-between;
+	display: inline-block;
+}
+#left{
+	width: 49.5%;
+}
+#right{
+	margin-left: 10px;
+	width: 49%;
+}
+a{
+	color:white;
+}
+a:hover{
+	text-decoration: none;
+	color:red;
+	transition: 2s;
+}
+::placeholder{
+	font-family: 'Times New Roman', Times, serif	;
+}

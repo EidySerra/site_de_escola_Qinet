@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Matrícula</title>
+    <link rel="stylesheet" href="estilo_matricula.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Formulário de confirmação</h1>
+        <form action="processa_matricula.php" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+            
+           
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" required>
+            
+            <label for="curso">Curso:</label>
+            <select id="curso" name="curso" required>
+                <option value="informatica">Tecnico de Informática</option>
+                <option value="administracao">Informatia de gestão</option>
+                <option value="engenharia">Maquinas e Motores</option>
+                <option value="engenharia">Instalações Electricas</option>
+                <option value="engenharia">Electronica e Telecomunicações</option>
+            </select>
+
+            <label for="classe">Classe que frequntou</label>
+            <select id="classe" name="classe" required>
+                <option value="10">10ª Classe</option>
+                <option value="11">11ª Classe</option>
+                <option value="12">12ª Classe</option>
+                <option value="12">13ª Classe</option>
+            </select>
+            <label for="classe">Classe que pretende frequentar</label>
+            <select id="classe" name="classe" required>
+                <option value="10">10ª Classe</option>
+                <option value="11">11ª Classe</option>
+                <option value="12">12ª Classe</option>
+                <option value="12">13ª Classe</option>
+            </select>
+            <a href="">Já es matriculado? faca comfirmação</a>
+            <br><br>
+            
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+</body>
+</html>
